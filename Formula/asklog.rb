@@ -1,4 +1,4 @@
-# The asklog command line, 2.0.14.
+# The asklog command line, 2.0.15.
 #
 # Generated from Formula/asklog.rb.in by packaging/render-formula.mjs. Edit
 # the template, not this file, and re-render at the next release.
@@ -9,8 +9,8 @@ class Asklog < Formula
   # `brew audit` refuses the explicit one as redundant (measured against
   # Homebrew 6.0.13). The filename is therefore load-bearing - a release that
   # renamed the tarball would silently change what the formula calls itself.
-  url "https://releases.asklog.ai/desktop/releases/2.0.14/asklog-cli-2.0.14.tar.gz"
-  sha256 "cf180d65ea7980544306706fd1d836160e8bf0123ef0cdc88154c97ce0485b0e"
+  url "https://releases.asklog.ai/desktop/releases/2.0.15/asklog-cli-2.0.15.tar.gz"
+  sha256 "6a500b585e6e4b0e1e626e383f9890bb767d9d08c7df18dc389e190fa93893c3"
 
   # Formula and not cask: this is a command, and casks are for `.app` bundles.
   # It is also the half of asklog that has never had an installer of any kind,

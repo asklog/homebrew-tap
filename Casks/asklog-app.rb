@@ -21,8 +21,8 @@
 # which is the one place a published build is recorded, and
 # `apps/web-cloud/test/packaging.test.ts` fails if the two ever disagree.
 cask "asklog-app" do
-  version "2.0.14"
-  sha256 "81929025dcc6c4d62fd70091c3891c93bc8c37c7055b5e9b1e6f9953421c76ae"
+  version "2.0.15"
+  sha256 "4360c3a31c4866515f55158686dc2d040a82c26f4324f335cd59746f88a98270"
 
   url "https://releases.asklog.ai/desktop/releases/#{version}/asklog-#{version}-mac-universal.dmg",
       verified: "releases.asklog.ai/desktop/releases/"
